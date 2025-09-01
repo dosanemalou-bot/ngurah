@@ -1,0 +1,19 @@
+body {
+background-color: blue;
+}
+
+.container-navbar {
+background-color: aqua;
+width: 100%;
+}
+
+.ul-navbar {
+height: 100px;
+display:flex;
+}
+
+.li-navbar {
+border: 1px solid red;
+list-style-type: none;
+padding: 10px;
+}
